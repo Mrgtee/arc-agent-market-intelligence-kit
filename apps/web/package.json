@@ -1,0 +1,18 @@
+{
+  "name": "@arc-agent-kit/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@arc-agent-kit/agent-core": "0.1.0",
+    "@arc-agent-kit/arc-unlock": "0.1.0",
+    "@arc-agent-kit/evidence": "0.1.0",
+    "@arc-agent-kit/quality-gates": "0.1.0",
+    "@arc-agent-kit/ui": "0.1.0"
+  }
+}

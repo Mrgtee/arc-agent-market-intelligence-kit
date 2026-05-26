@@ -1,0 +1,12 @@
+{
+  "name": "@arc-agent-kit/arc-unlock",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": { "@arc-agent-kit/agent-core": "0.1.0" }
+}

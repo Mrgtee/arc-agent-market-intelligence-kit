@@ -1,0 +1,38 @@
+{
+  "name": "arc-agent-market-intelligence-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A starter kit for building AI agents on Arc that produce evidence-backed calls, gate reasoning with USDC unlocks, and track outcomes.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm -w @arc-agent-kit/web run dev",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "test": "node --import tsx --test \"packages/**/*.test.ts\" \"apps/worker/src/**/*.test.ts\"",
+    "worker:health": "npm -w @arc-agent-kit/worker run health",
+    "worker:scan": "npm -w @arc-agent-kit/worker run scan",
+    "worker:sports": "npm -w @arc-agent-kit/worker run sports",
+    "worker:expire": "npm -w @arc-agent-kit/worker run expire",
+    "contracts:test": "PATH=$HOME/.foundry/bin:$PATH forge test --root contracts"
+  },
+  "dependencies": {
+    "next": "^15.5.6",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^24.9.1",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "eslint": "^9.39.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.2"
+  }
+}
